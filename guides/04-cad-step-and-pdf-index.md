@@ -1,13 +1,13 @@
 # Guide 04 · 3D CAD (STEP / ZIP) & English PDF Technical Index
 
-Complete verification index of all **21 3D STEP CAD models**, **21 compressed ZIP packages**, and **38 English PDF drawings & technical datasheets** hosted on [https://www.venorsen.com/resources.html](https://www.venorsen.com/resources.html). Binary CAD/PDF files are intentionally linked directly to the official VENORSEN download CDN rather than mirrored into Git history.
+Complete verification index of all **23 3D STEP CAD models**, **23 compressed ZIP packages**, and **42 English PDF drawings & technical datasheets** hosted on [https://www.venorsen.com/resources.html](https://www.venorsen.com/resources.html). Binary CAD/PDF files are intentionally linked directly to the official VENORSEN download CDN rather than mirrored into Git history.
 
 > **Interactive 3D Browser Viewer:** Every model product page on `venorsen.com` includes an **Inspect 3D** viewer alongside direct STEP, ZIP, and PDF downloads.  
 > **Reference Notice:** 3D STEP models are open-surface/shell reference geometries for machine bed layout, clearance, and mounting interface review. Confirm final supplied configuration and drawing revision with VENORSEN engineering before production integration.
 
 ---
 
-## 1. 3D STEP & ZIP CAD Library (All 21 Configurations)
+## 1. 3D STEP & ZIP CAD Library (All 23 Configurations)
 
 | Config Key | Model | Angle | STEP File & Size | STEP SHA-256 | ZIP Package & Size | ZIP SHA-256 |
 | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -32,17 +32,20 @@ Complete verification index of all **21 3D STEP CAD models**, **21 compressed ZI
 | `vn-h260-k-0` | [VN-H260-K](https://www.venorsen.com/products/vn-h260-k.html) | 0° | [VENORSEN_VN-H260-K_0deg_3D_Reference.step](https://www.venorsen.com/downloads/cad/VENORSEN_VN-H260-K_0deg_3D_Reference.step) (9.31 MB, 9,765,359 B) | `bff61501f4da38f6fe50f903d4c00ad0675fbc6d32b9d978e9bdad838b7faaf8` | [VENORSEN_VN-H260-K_0deg_3D_Reference.zip](https://www.venorsen.com/downloads/cad/VENORSEN_VN-H260-K_0deg_3D_Reference.zip) (1.96 MB, 2,056,793 B) | `6b82e50a225cd029d298e2022eadaa2bfbcb90b613268a821e1b1d571d7e86da` |
 | `vn-h260-k-180` | [VN-H260-K](https://www.venorsen.com/products/vn-h260-k.html) | 180° | [VENORSEN_VN-H260-K_180deg_3D_Reference.step](https://www.venorsen.com/downloads/cad/VENORSEN_VN-H260-K_180deg_3D_Reference.step) (8.61 MB, 9,023,403 B) | `a20e680d4609340d9d286c2f258e88131ded548044238d8748f62c8c7e9afe64` | [VENORSEN_VN-H260-K_180deg_3D_Reference.zip](https://www.venorsen.com/downloads/cad/VENORSEN_VN-H260-K_180deg_3D_Reference.zip) (1.82 MB, 1,905,942 B) | `258db5a9dffce3eca9dc74a45adefa0cd675e52acc41f78d1511db1933dfb600` |
 | `vn-560` | [VN-560](https://www.venorsen.com/products/vn-560.html) | — | [VN-560_0deg_140Flange_3D_Reference.step](https://www.venorsen.com/downloads/cad/VN-560_0deg_140Flange_3D_Reference.step) (11.51 MB, 12,067,118 B) | `1e2510843f9b59d50c8539dd5e03936dbf1e42751c8f73725945c546a1eafa9a` | [VN-560_0deg_140Flange_3D_Reference.zip](https://www.venorsen.com/downloads/cad/VN-560_0deg_140Flange_3D_Reference.zip) (2.49 MB, 2,610,432 B) | `438f4e867284b05998fcd112f46ace4cefeb4b00b89e92a0bcc35c0dc21acba6` |
+| `vn-850fc` | [VN-850FC](https://www.venorsen.com/products/vn-850fc.html) | — | [VN-850FC_3D_Reference.step](https://www.venorsen.com/downloads/cad/VN-850FC_3D_Reference.step) (5.48 MB, 5,750,867 B) | `ec483f0336316c6b9da137e5345fba60d8d158347f75cd59135b40fd6d8880ef` | [VN-850FC_3D_Reference.zip](https://www.venorsen.com/downloads/cad/VN-850FC_3D_Reference.zip) (1.14 MB, 1,192,889 B) | `1eb709a247c5c2fa37dc18115ca7be064ddb3e8619df05f7b63521082c4ecd55` |
+| `vn-850` | [VN-850](https://www.venorsen.com/products/vn-850.html) | — | [VN-850_3D_Reference.step](https://www.venorsen.com/downloads/cad/VN-850_3D_Reference.step) (6.85 MB, 7,186,189 B) | `effb32b89a69701a34ceeb92b031657c2ca8023aa6b5359c8d4c2b9e1f1d1ac4` | [VN-850_3D_Reference.zip](https://www.venorsen.com/downloads/cad/VN-850_3D_Reference.zip) (1.38 MB, 1,446,804 B) | `b358fd5c1f22cba10de681a3c7a270d87699e82ca50b3643902c208a857c848d` |
 
 ### CAD Geometry Notes (from `cad.json`)
 
 - **120–260 Front Chucks (`11` configs):** Clean reference STEP models for layout and interface clearance.
 - **Rear Chucks & Heavy 560/580 (`10` configs):** `VN-H120-K`, `VN-H120-KP`, `VN-H180-K`, `VN-H260-K`, `VN-560` (`0°` / `140-flange`), and `VN-580FC` (`90°` reducer orientation) carry the advisory note: *"Some surfaces may require repair in CAD software. Use this file as a reference, not as a validated solid model."*
+- **Super-Heavy 850 Series (`2` configs):** Current `VN-850FC` (180-flange, 1:7) and `VN-850` (142-flange, 1:3) STEP models are open-surface reference geometries from smaller models — **obtain the approved 220-flange G-series installation drawing prior to manufacture.**
 
 ---
 
-## 2. English Installation Drawings & Technical Datasheets (38 Verified PDFs)
+## 2. English Installation Drawings & Technical Datasheets (42 Verified PDFs)
 
-Nineteen configurations carry both an Installation Drawing PDF and a Technical Data PDF (`19 × 2 = 38` PDFs). `VN-Q260FC-L` and `VN-Q260FC-S` PDF packages are **Pending confirmation** (3D STEP reference files are available above).
+Twenty-one configurations carry both an Installation Drawing PDF and a Technical Data PDF (`21 × 2 = 42` PDFs). `VN-Q260FC-L` and `VN-Q260FC-S` PDF packages are **Pending confirmation** (3D STEP reference files are available above).
 
 | Config Key | Model | Angle | Installation Drawing PDF (Rev / Size / SHA-256) | Technical Data PDF (Rev / Size / SHA-256) |
 | :--- | :--- | :---: | :--- | :--- |
@@ -67,6 +70,8 @@ Nineteen configurations carry both an Installation Drawing PDF and a Technical D
 | `vn-h260-k-0` | [VN-H260-K](https://www.venorsen.com/products/vn-h260-k.html) | 0° | [VENORSEN_VN-H260-K_0deg_Installation_Drawing_RevA.pdf](https://www.venorsen.com/downloads/VENORSEN_VN-H260-K_0deg_Installation_Drawing_RevA.pdf) · Rev A · 3.44 MB (3,607,066 B)<br>`3b542bcca8e9581189f44d8e0fee46a122462a858ee3ec65a08ede86d075ecb9` | [VENORSEN_VN-H260-K_0deg_Technical_Data_RevA.pdf](https://www.venorsen.com/downloads/VENORSEN_VN-H260-K_0deg_Technical_Data_RevA.pdf) · Rev A · 2.73 MB (2,862,160 B)<br>`498d6eae4804c91dedd94dfee750518ae92a9cb8761fe949e4bf674a516e1fc0` |
 | `vn-h260-k-180` | [VN-H260-K](https://www.venorsen.com/products/vn-h260-k.html) | 180° | [VENORSEN_VN-H260-K_180deg_Installation_Drawing_RevA.pdf](https://www.venorsen.com/downloads/VENORSEN_VN-H260-K_180deg_Installation_Drawing_RevA.pdf) · Rev A · 3.32 MB (3,476,059 B)<br>`85fd79e9dbab244360a093f9a4b6e5ac3a6e95498ff03b1864fb0bba3a1f5aac` | [VENORSEN_VN-H260-K_180deg_Technical_Data_RevA.pdf](https://www.venorsen.com/downloads/VENORSEN_VN-H260-K_180deg_Technical_Data_RevA.pdf) · Rev A · 2.60 MB (2,730,705 B)<br>`0678ee0769320325d831424136ba6ec541444db4c2a3e6d4fd2c5999080b1605` |
 | `vn-560` | [VN-560](https://www.venorsen.com/products/vn-560.html) | — | [VN-560_Installation_Drawing_RevA.pdf](https://www.venorsen.com/downloads/VN-560_Installation_Drawing_RevA.pdf) · Rev A · 4.75 MB (4,985,787 B)<br>`e14690d3da0f82d7dc8b6e2cb5277aef3b3bf8be539ec89f54e350bcf4be6648` | [VN-560_Technical_Data_RevA.pdf](https://www.venorsen.com/downloads/VN-560_Technical_Data_RevA.pdf) · Rev A · 4.04 MB (4,241,065 B)<br>`5c57c1ba2fc69be00276831ef59f3f146ff80af9a891be13e4869bb897cb1186` |
+| `vn-850fc` | [VN-850FC](https://www.venorsen.com/products/vn-850fc.html) | — | [VN-850FC_Installation_Drawing_RevA.pdf](https://www.venorsen.com/downloads/VN-850FC_Installation_Drawing_RevA.pdf) · Rev A · 0.30 MB (312,211 B)<br>`d0df4cb2636ef89cc7bcf3e17ea6f7ed80e5a28f7fe7a2006c3d0f855efeef76` | [VN-850FC_Technical_Data_RevA.pdf](https://www.venorsen.com/downloads/VN-850FC_Technical_Data_RevA.pdf) · Rev A · 0.17 MB (177,758 B)<br>`ddcd8eebab24c252c81d6d824afef2afcd46bc11e837e8310f18057e2a7128c6` |
+| `vn-850` | [VN-850](https://www.venorsen.com/products/vn-850.html) | — | [VN-850_Installation_Drawing_RevA.pdf](https://www.venorsen.com/downloads/VN-850_Installation_Drawing_RevA.pdf) · Rev A · 0.32 MB (331,574 B)<br>`bf9ee3665916db1b8d05480ff14d8c36ba160405026431d3a987dfee10bc0870` | [VN-850_Technical_Data_RevA.pdf](https://www.venorsen.com/downloads/VN-850_Technical_Data_RevA.pdf) · Rev A · 0.19 MB (199,526 B)<br>`1066ca5711f22a10656b7f83aa644b292a5b43c4b558f7771415dd7457b77262` |
 
 ---
 
