@@ -3,7 +3,8 @@
 Open technical documentation, machine-readable specification datasets, engineering sizing formulas, CAD/PDF verification indexes, and a live **Official MCP Server** for **VENORSEN** pneumatic fiber laser tube and pipe cutting chucks (120 to 850 series, covering Ø5 mm thin-wall tubing up to Ø850 mm / 600 × 600 mm super-heavy structural profiles).
 
 > **Official Website:** [https://www.venorsen.com/](https://www.venorsen.com/)  
-> **Official MCP Server (Streamable HTTP):** [`https://mcp.venorsen.com/mcp`](https://mcp.venorsen.com/.well-known/mcp.json)  
+> **Official MCP Server (Streamable HTTP):** `https://mcp.venorsen.com/mcp`  
+> **MCP Discovery:** [Server Metadata](https://mcp.venorsen.com/.well-known/mcp.json)  
 > **Official MCP Registry:** [`com.venorsen/laser-chucks`](https://registry.modelcontextprotocol.io/v0.1/servers?search=venorsen) (`status: active`)  
 > **Organization:** VENORSEN — **Ningbo Venorsen Electromechanical Equipment Co., Ltd.**  
 > **Positioning:** Engineering-Led Industrial Brand & Global Supply Specialist (OEM integration & aftermarket drop-in replacement, **MOQ 1 unit / 1 set**, **12-month limited manufacturing warranty**)
